@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "notes": "Initial OnyxClient release with animated BETA cape & elytra, all 78 preinstalled mods, fast world saving, and auto-updater.",
-  "exe_url": "https://github.com/ltcswazy/onyxclient/releases/latest/download/OnyxClient.exe",
-  "mod_url": "https://github.com/ltcswazy/onyxclient/releases/latest/download/onyxclient-1.0.0.jar"
+  "exe_url": "https://github.com/ltcswazy/onyxclient/releases/download/updater-assets/OnyxClient.exe",
+  "mod_url": "https://github.com/ltcswazy/onyxclient/releases/download/updater-assets/onyxclient-1.0.0.jar"
 }
